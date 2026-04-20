@@ -1,0 +1,26 @@
+{
+  "name": "@opencode-ai/plugin-advisor",
+  "version": "0.1.0",
+  "description": "Strategic advisor subagent for architecture decisions, security review, and complex trade-offs",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/index.ts"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "advisor",
+    "architecture",
+    "security"
+  ],
+  "author": "minicx",
+  "license": "MIT",
+  "peerDependencies": {
+    "@opencode-ai/plugin": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/loss-and-quick/opencode-plugin-advisor.git"
+  }
+}
