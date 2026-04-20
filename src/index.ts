@@ -38,6 +38,7 @@ const server: Plugin = async (_input) => {
           webfetch: "allow",
           websearch: "allow",
         },
+        ...cfg.agent.advisor,
       }
     },
   }
